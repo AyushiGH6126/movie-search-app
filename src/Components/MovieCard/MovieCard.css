@@ -6,15 +6,12 @@
   width: 100%;
   min-width: 0;
 }
-
 .movie-card img {
   width: 100%;
-  height: 100;
+  aspect-ratio: 2 / 3;
   object-fit: cover;
   display: block;
-  image-rendering: auto;
 }
-
 .movie-card h2 {
   font-size: 2rem;
   margin: 10px;
