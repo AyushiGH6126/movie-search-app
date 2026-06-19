@@ -18,6 +18,10 @@ A responsive Movie Search App built using React and the OMDb API. Users can sear
 - CSS3
 - OMDb API
 - Vite
+- 
+## Live Demo
+
+https://movie-search-app-one-navy.vercel.app
 
 ## 📸 Screenshots
 
